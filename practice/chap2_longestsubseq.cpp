@@ -4,7 +4,6 @@ using namespace std;
 
 int main() {
     int n, q; cin >> n >> q;
-    long long s = 0;
     vector<int> a(n);
 
     for (int &x : a) cin >> x;
